@@ -1,4 +1,5 @@
 ## Hi there 👋
+I'm undergraduate student of patan multiple campus. I'm studying Masters in information technology. I love coding.
 
 <!--
 **anish-shrestha1/anish-shrestha1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
